@@ -8,8 +8,9 @@
     - ctrl + d: copy the line
     - alt + shift + (arrow up or arrow down): move code lines
     - ctrl + y: delete the line
-- Search
+- Search / Navigation
     - ctrl + n: search a class
+    - **ctrl + b: navigation by declaration, allowing us to access the definition of a type, as well as the use of that type (interesting!)**
 - Refactor
     - F6: move
 - ctrl + space: autocomplete
