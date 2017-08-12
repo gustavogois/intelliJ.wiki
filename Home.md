@@ -6,6 +6,8 @@
 - Execute the program:
     - alt + shift + f10: show the options for execute the program
     - shift + f10: execute the last
+- Refactor
+    - F6: move
 
 # Templates
 
