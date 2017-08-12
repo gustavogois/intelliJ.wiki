@@ -9,6 +9,7 @@
     - shift + f10: execute the last
 - Refactor
     - F6: move
+- ctrl + space: autocomplete
 
 # Templates
 
