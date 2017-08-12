@@ -10,6 +10,7 @@
     - ctrl + y: delete the line
 - Search / Navigation
     - ctrl + n: search a class
+    - shift + shift: search everywhere
     - **ctrl + b: navigation by declaration, allowing us to access the definition of a type, as well as the use of that type (interesting!)**
     - alt + (arrow left or right): navigation between tabs
     - closing tabs:
