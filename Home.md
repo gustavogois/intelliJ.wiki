@@ -11,6 +11,7 @@
 - Search / Navigation
     - ctrl + n: search a class
     - **ctrl + b: navigation by declaration, allowing us to access the definition of a type, as well as the use of that type (interesting!)**
+    - alt + (arrow left or right): navigation between tabs
 - Refactor
     - F6: move
 - ctrl + space: autocomplete
