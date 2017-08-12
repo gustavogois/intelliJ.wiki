@@ -1,13 +1,15 @@
 # Shortcuts:
 
 - Help > Keymap Reference: PDF containing all preconfigured shortcuts
-- insert / new / create
+- insert / new / create / editing
     - alt + enter: show intention action
     - Alt + Insert: new or generate, depending on context
     - alt + shift + insert: column's model insertion. 
+    - ctrl + d: copy the line
+    - alt + shift + (arrow up or arrow down): move code lines
+    - ctrl + y: delete the line
 - Search
     - ctrl + n: search a class
-    - ctrl + d: copy the line
 - General facilities
     - Execute the program:
         - alt + shift + f10: show the options for execute the program. On the bottom of IntelliJ will display 'Column'. After that, select the lines that you want insert in column mode
