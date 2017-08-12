@@ -33,6 +33,7 @@
     - ctrl + shift + f12: hide all screens except the editor
         - shift + f10: execute the last
     - ctrl + shift + a: search IntelliJ's functionality (find action)
+    - ctrl + h: see the hierarchy
 
 # Templates
 
