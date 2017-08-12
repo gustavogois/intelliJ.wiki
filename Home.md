@@ -6,6 +6,7 @@
 
 # Templates
 
-- psvm - método main
+- psvm - main method
+- sout - System.out
 
 
