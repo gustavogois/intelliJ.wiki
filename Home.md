@@ -20,6 +20,7 @@
     - f5: copy
     - shift + f6: rename
     - **ctrl + alt + l: reformat code**
+    - ctrl + alt + m: method extract
 - ctrl + space: autocomplete
 - General facilities
     - Execute the program:
