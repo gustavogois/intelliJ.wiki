@@ -18,6 +18,7 @@
 - Refactor
     - f6: move
     - f5: copy
+    - shift + f6: rename
     - **ctrl + alt + l: reformat code**
 - ctrl + space: autocomplete
 - General facilities
