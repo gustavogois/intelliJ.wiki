@@ -16,7 +16,9 @@
         - ctrl + f4: close the actual
         - alt + shift + x: close all
 - Refactor
-    - F6: move
+    - f6: move
+    - f5: copy
+    - **ctrl + alt + l: reformat code**
 - ctrl + space: autocomplete
 - General facilities
     - Execute the program:
