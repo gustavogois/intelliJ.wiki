@@ -12,6 +12,7 @@
     - ctrl + n: search a class
     - ctrl + shift + n: search a file
     - shift + shift: search everywhere
+    - ctrl + e: recent files
     - **ctrl + b: navigation by declaration, allowing us to access the definition of a type, as well as the use of that type (interesting!)**
     - alt + (arrow left or right): navigation between tabs
     - closing tabs:
