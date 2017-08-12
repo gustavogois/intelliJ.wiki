@@ -1,13 +1,18 @@
 # Shortcuts:
 
 - Help > Keymap Reference: PDF containing all preconfigured shortcuts
-- alt + enter: show intention action
-- Alt + Insert: new or generate, depending on context
-- alt + shift + insert: column's model insertion. 
-- Execute the program:
-    - alt + shift + f10: show the options for execute the program. On the bottom of IntelliJ will display 'Column'. After that, select the lines that you want insert in column mode
-- ctrl + shift + f12: hide all screens except the editor
-    - shift + f10: execute the last
+- insert / new / create
+    - alt + enter: show intention action
+    - Alt + Insert: new or generate, depending on context
+    - alt + shift + insert: column's model insertion. 
+- Search
+    - ctrl + n: search a class
+    - ctrl + d: copy the line
+- General facilities
+    - Execute the program:
+        - alt + shift + f10: show the options for execute the program. On the bottom of IntelliJ will display 'Column'. After that, select the lines that you want insert in column mode
+    - ctrl + shift + f12: hide all screens except the editor
+        - shift + f10: execute the last
 - Refactor
     - F6: move
 - ctrl + space: autocomplete
