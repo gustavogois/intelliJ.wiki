@@ -15,6 +15,7 @@
     - ctrl + shift + f: Find in Path
     - shift + shift: search everywhere
     - ctrl + e: recent files
+    - alt + f7: find usages
     - **ctrl + b: navigation by declaration, allowing us to access the definition of a type, as well as the use of that type (interesting!)**
     - alt + (arrow left or right): navigation between tabs
     - closing tabs:
