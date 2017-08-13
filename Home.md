@@ -3,7 +3,7 @@
 - Help > Keymap Reference: PDF containing all preconfigured shortcuts
 - insert / new / create / editing
     - alt + enter: show intention action
-    - Alt + Insert: new or generate, depending on context
+    - Alt + Insert: new, generate or **refactor**, depending on context
     - alt + shift + insert: column's model insertion. 
     - ctrl + d: copy the line
     - alt + shift + (arrow up or arrow down): move code lines
