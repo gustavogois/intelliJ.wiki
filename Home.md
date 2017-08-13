@@ -23,11 +23,12 @@
         - alt + shift + x: close all
     - alt + home: navegação por barra
 - Refactor
+    - **ctrl + alt + l: reformat code**
     - **ctrl + shift + alt + t: Refactor This**
     - f6: move
     - f5: copy
     - shift + f6: rename
-    - **ctrl + alt + l: reformat code**
+    - ctrl + shift + f6: type migration
     - ctrl + alt + m: method extract
 - ctrl + space: autocomplete
 - General facilities
