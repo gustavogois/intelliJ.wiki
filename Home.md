@@ -3,6 +3,11 @@
 - Help > Keymap Reference: PDF containing all preconfigured shortcuts
 - insert / new / create / editing
     - alt + enter: show intention action
+        - .var: create variable
+        - .field: create field
+        - ctrl + alt + v: create local variable
+        - ctrl + alt + f: create attribute
+        - ctrl + alt + c: create constant
     - Alt + Insert: new, generate or **refactor**, depending on context
     - alt + shift + insert: column's model insertion. 
     - ctrl + d: copy the line (or the text selected)
