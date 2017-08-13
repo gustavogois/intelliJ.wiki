@@ -21,6 +21,7 @@
     - closing tabs:
         - ctrl + f4: close the actual
         - alt + shift + x: close all
+    - alt + home: navegação por barra
 - Refactor
     - f6: move
     - f5: copy
@@ -36,6 +37,7 @@
     - ctrl + shift + a: search IntelliJ's functionality (find action)
     - ctrl + h: see the hierarchy
     - **ctrl + F12: see the class's members**
+
 
 # Templates
 
