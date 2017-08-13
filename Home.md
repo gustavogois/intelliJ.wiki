@@ -5,7 +5,7 @@
     - alt + enter: show intention action
     - Alt + Insert: new, generate or **refactor**, depending on context
     - alt + shift + insert: column's model insertion. 
-    - ctrl + d: copy the line
+    - ctrl + d: copy the line (or the text selected)
     - alt + shift + (arrow up or arrow down): move code lines
     - ctrl + y: delete the line
     - ctrl + w: selection by progression
