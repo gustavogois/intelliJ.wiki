@@ -23,6 +23,7 @@
         - alt + shift + x: close all
     - alt + home: navegação por barra
 - Refactor
+    - **ctrl + shift + alt + t: Refactor This**
     - f6: move
     - f5: copy
     - shift + f6: rename
