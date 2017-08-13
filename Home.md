@@ -52,7 +52,9 @@
 
 # Templates
 
+- ctrl + j - live templates
 - psvm - main method
 - sout - System.out
+
 
 
