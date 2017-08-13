@@ -8,6 +8,7 @@
     - ctrl + d: copy the line
     - alt + shift + (arrow up or arrow down): move code lines
     - ctrl + y: delete the line
+    - ctrl + w: selection by progression
 - Search / Navigation
     - ctrl + n: search a class
     - ctrl + shift + n: search a file
