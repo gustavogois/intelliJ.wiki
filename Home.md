@@ -34,7 +34,7 @@
         - shift + f10: execute the last
     - ctrl + shift + a: search IntelliJ's functionality (find action)
     - ctrl + h: see the hierarchy
-    - ctrl + F12: see the class's members
+    - **ctrl + F12: see the class's members**
 
 # Templates
 
