@@ -5,6 +5,7 @@
     - alt + enter: show intention action
         - .var: create variable
         - .field: create field
+        - .const: create constant
         - ctrl + alt + v: create local variable
         - ctrl + alt + f: create attribute
         - ctrl + alt + c: create constant
